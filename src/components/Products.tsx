@@ -62,7 +62,7 @@ const otherProducts = [
 
 const Products = () => {
   return (
-    <section id="produtos" className="py-12 sm:py-16 md:py-20 lg:py-32 relative overflow-hidden">
+    <section id="produtos" className="py-12 sm:py-16 md:py-20 lg:py-28 xl:py-32 2xl:py-40 relative overflow-hidden">
       {/* Background Image */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
@@ -70,29 +70,29 @@ const Products = () => {
       >
         <div className="absolute inset-0 bg-secondary/85" />
       </div>
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="container mx-auto relative z-10">
         {/* Section Header */}
-        <div className="max-w-3xl mx-auto text-center mb-10 sm:mb-12 lg:mb-16">
+        <div className="max-w-4xl mx-auto text-center mb-10 sm:mb-12 lg:mb-16 xl:mb-20">
           <span className="text-accent font-semibold text-xs sm:text-sm uppercase tracking-wider mb-3 sm:mb-4 block">
             Nossos produtos
           </span>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4 sm:mb-6">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-foreground mb-4 sm:mb-6">
             Tudo o que você <span className="text-gradient-gold">precisa</span>
           </h2>
-          <p className="text-muted-foreground text-base sm:text-lg px-2">
+          <p className="text-muted-foreground text-base sm:text-lg lg:text-xl px-2">
             Oferecemos uma linha completa de produtos para materiais elétricos, hidráulicos e de construção com qualidade garantida.
           </p>
         </div>
 
         {/* Featured Products with Images */}
-        <div className="grid sm:grid-cols-2 gap-4 sm:gap-5 lg:gap-6 mb-8 sm:mb-10 lg:mb-12">
+        <div className="grid sm:grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-5 lg:gap-6 xl:gap-8 mb-8 sm:mb-10 lg:mb-12 xl:mb-16">
           {products.map((product, index) => (
             <div
               key={index}
-              className="group bg-card rounded-xl sm:rounded-2xl overflow-hidden border border-border hover:border-accent/50 hover:shadow-elevated transition-all duration-300"
+              className="group bg-card rounded-xl sm:rounded-2xl lg:rounded-3xl overflow-hidden border border-border hover:border-accent/50 hover:shadow-elevated transition-all duration-300"
             >
               {/* Image */}
-              <div className="relative h-36 sm:h-44 md:h-48 overflow-hidden">
+              <div className="relative h-36 sm:h-44 md:h-48 lg:h-52 xl:h-44 2xl:h-52 overflow-hidden">
                 <img
                   src={product.image}
                   alt={`Produtos de ${product.title.toLowerCase()} disponíveis na General Materiais Elétricos`}
@@ -129,11 +129,11 @@ const Products = () => {
         </div>
 
         {/* Other Products */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-8 sm:mb-10 lg:mb-12">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 xl:gap-6 mb-8 sm:mb-10 lg:mb-12 xl:mb-16">
           {otherProducts.map((product, index) => (
             <div
               key={index}
-              className="group bg-card rounded-lg sm:rounded-xl p-4 sm:p-5 border border-border hover:border-accent/50 hover:shadow-card transition-all duration-300 hover-lift"
+              className="group bg-card rounded-lg sm:rounded-xl lg:rounded-2xl p-4 sm:p-5 lg:p-6 xl:p-8 border border-border hover:border-accent/50 hover:shadow-card transition-all duration-300 hover-lift"
             >
               <div className="w-9 h-9 sm:w-11 sm:h-11 bg-accent/10 rounded-lg flex items-center justify-center mb-3 sm:mb-4 group-hover:bg-accent/20 transition-colors">
                 <product.icon className="w-4 h-4 sm:w-5 sm:h-5 text-accent" />
@@ -147,7 +147,7 @@ const Products = () => {
         </div>
 
         {/* Vitrine CTA Section */}
-        <div className="mb-10 sm:mb-12 lg:mb-16">
+        <div className="mb-10 sm:mb-12 lg:mb-16 xl:mb-20">
           <div className="relative rounded-xl sm:rounded-2xl lg:rounded-3xl overflow-hidden bg-gradient-hero">
             {/* Decorative Elements - hidden on mobile */}
             <div className="hidden sm:block absolute top-0 right-0 w-48 md:w-64 h-48 md:h-64 bg-accent/10 rounded-full -translate-y-1/2 translate-x-1/2" />
@@ -155,15 +155,15 @@ const Products = () => {
             <div className="hidden md:block absolute top-4 left-4 w-12 lg:w-16 h-12 lg:h-16 border-l-2 border-t-2 border-accent/30" />
             <div className="hidden md:block absolute bottom-4 right-4 w-12 lg:w-16 h-12 lg:h-16 border-r-2 border-b-2 border-accent/30" />
             
-            <div className="relative z-10 p-5 sm:p-8 md:p-10 lg:p-16">
-              <div className="grid lg:grid-cols-2 gap-6 sm:gap-8 items-center">
+            <div className="relative z-10 p-5 sm:p-8 md:p-10 lg:p-16 xl:p-20">
+              <div className="grid lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-12 xl:gap-16 items-center">
                 <div>
                   <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full border border-accent/30 bg-accent/10 mb-4 sm:mb-6">
                     <Store className="w-3 h-3 sm:w-4 sm:h-4 text-accent" />
                     <span className="text-accent text-xs sm:text-sm font-medium">Vitrine online</span>
                   </div>
                   
-                  <h3 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-primary-foreground mb-3 sm:mb-4">
+                  <h3 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-primary-foreground mb-3 sm:mb-4 lg:mb-6">
                     Explore nossa <span className="text-gradient-gold">vitrine completa</span>
                   </h3>
                   
@@ -233,11 +233,11 @@ const Products = () => {
         </div>
 
         {/* Markets */}
-        <div className="mt-12 sm:mt-16 lg:mt-20">
-          <h3 className="text-xl sm:text-2xl font-bold text-foreground text-center mb-6 sm:mb-8 lg:mb-10">
+        <div className="mt-12 sm:mt-16 lg:mt-20 xl:mt-28">
+          <h3 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-foreground text-center mb-6 sm:mb-8 lg:mb-10 xl:mb-14">
             Mercados de <span className="text-gradient-gold">atuação</span>
           </h3>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 xl:gap-6">
             {[
               { title: 'Construção civil', desc: 'Residencial, comercial e industrial' },
               { title: 'Infraestrutura', desc: 'Rodovias, aeroportos e energia' },
@@ -246,7 +246,7 @@ const Products = () => {
             ].map((market, index) => (
               <div
                 key={index}
-                className="text-center p-4 sm:p-5 lg:p-6 rounded-lg sm:rounded-xl bg-card border border-border"
+                className="text-center p-4 sm:p-5 lg:p-6 xl:p-8 rounded-lg sm:rounded-xl lg:rounded-2xl bg-card border border-border"
               >
                 <h4 className="font-semibold text-foreground text-sm sm:text-base mb-1">{market.title}</h4>
                 <p className="text-muted-foreground text-xs sm:text-sm hidden sm:block">{market.desc}</p>

@@ -7,7 +7,7 @@ const Hero = () => {
   return (
     <section
       id="inicio"
-      className="relative min-h-screen flex items-center justify-center pt-20 pb-8 overflow-hidden"
+      className="relative min-h-[100dvh] flex items-center justify-center pt-20 sm:pt-24 pb-8 sm:pb-12 overflow-hidden"
     >
       {/* Background Image */}
       <div 
@@ -34,8 +34,8 @@ const Hero = () => {
       <div className="hidden sm:block absolute top-20 right-0 w-24 md:w-32 h-1 bg-gradient-gold" />
       <div className="hidden sm:block absolute bottom-20 left-0 w-24 md:w-32 h-1 bg-gradient-gold" />
 
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="max-w-5xl mx-auto text-center">
+      <div className="container mx-auto relative z-10">
+        <div className="max-w-6xl mx-auto text-center px-2 sm:px-0">
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full border border-accent/30 bg-accent/10 backdrop-blur-sm mb-6 sm:mb-8 animate-fade-in">
             <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
@@ -45,7 +45,7 @@ const Hero = () => {
           </div>
 
           {/* H1 - Company Name */}
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-primary-foreground mb-4 sm:mb-6 animate-slide-up drop-shadow-lg leading-tight">
+          <h1 className="text-2xl xs:text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl 2xl:text-8xl font-bold text-primary-foreground mb-4 sm:mb-6 animate-slide-up drop-shadow-lg leading-tight">
             General{' '}
             <span className="text-gradient-gold block sm:inline">Materiais Elétricos</span>
           </h1>
@@ -85,7 +85,7 @@ const Hero = () => {
           </div>
 
           {/* Stats */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 mt-12 sm:mt-16 pt-8 sm:pt-16 border-t border-primary-foreground/10 animate-fade-in" style={{ animationDelay: '0.4s' }}>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 xl:gap-12 mt-10 sm:mt-14 lg:mt-20 pt-8 sm:pt-12 lg:pt-16 border-t border-primary-foreground/10 animate-fade-in" style={{ animationDelay: '0.4s' }}>
             {[
               { value: '10+', label: 'Categorias' },
               { value: '500+', label: 'Produtos' },
@@ -93,7 +93,7 @@ const Hero = () => {
               { value: '5★', label: 'Avaliação' },
             ].map((stat, index) => (
               <div key={index} className="text-center">
-                <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-accent mb-1 sm:mb-2 drop-shadow-md">
+                <div className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-accent mb-1 sm:mb-2 drop-shadow-md">
                   {stat.value}
                 </div>
                 <div className="text-primary-foreground/70 text-xs sm:text-sm uppercase tracking-wide">
