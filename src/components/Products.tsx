@@ -1,5 +1,9 @@
 import { Wrench, Cable, Layers, Droplets, Building2, Lightbulb, Plug, Package } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import productToolsImage from '@/assets/product-tools.jpg';
+import productCablesImage from '@/assets/product-cables.jpg';
+import productLightingImage from '@/assets/product-lighting.jpg';
+import productConstructionImage from '@/assets/product-construction.jpg';
 
 const products = [
   {
@@ -7,48 +11,51 @@ const products = [
     title: 'Ferramentas',
     description: 'Ferramentas manuais e elétricas das melhores marcas para profissionais e amadores.',
     items: ['Chaves', 'Alicates', 'Furadeiras', 'Serras'],
+    image: productToolsImage,
   },
   {
     icon: Cable,
     title: 'Cabos elétricos',
     description: 'Cabos e fios elétricos de alta qualidade para instalações residenciais e industriais.',
     items: ['Fios flexíveis', 'Cabos rígidos', 'Cabos PP', 'Cabos blindados'],
-  },
-  {
-    icon: Layers,
-    title: 'Argamassas e massas',
-    description: 'Argamassas, massas e rejuntes para acabamento perfeito em suas obras.',
-    items: ['Argamassa colante', 'Massa corrida', 'Rejuntes', 'Gesso'],
-  },
-  {
-    icon: Building2,
-    title: 'Material para construção',
-    description: 'Materiais essenciais para sua obra, do início ao acabamento.',
-    items: ['Cimento', 'Tijolos', 'Telhas', 'Pisos'],
-  },
-  {
-    icon: Droplets,
-    title: 'Hidráulica',
-    description: 'Tubos, conexões e acessórios hidráulicos para instalações residenciais e comerciais.',
-    items: ['Tubos PVC', 'Conexões', 'Registros', 'Válvulas'],
+    image: productCablesImage,
   },
   {
     icon: Lightbulb,
     title: 'Iluminação',
     description: 'Lâmpadas, luminárias e acessórios para iluminar qualquer ambiente.',
     items: ['Lâmpadas LED', 'Luminárias', 'Spots', 'Fitas LED'],
+    image: productLightingImage,
+  },
+  {
+    icon: Building2,
+    title: 'Material para construção',
+    description: 'Materiais essenciais para sua obra, do início ao acabamento.',
+    items: ['Cimento', 'Tijolos', 'Telhas', 'Pisos'],
+    image: productConstructionImage,
+  },
+];
+
+const otherProducts = [
+  {
+    icon: Layers,
+    title: 'Argamassas e massas',
+    description: 'Argamassas, massas e rejuntes para acabamento perfeito.',
+  },
+  {
+    icon: Droplets,
+    title: 'Hidráulica',
+    description: 'Tubos, conexões e acessórios hidráulicos.',
   },
   {
     icon: Plug,
     title: 'Elétrica',
-    description: 'Interruptores, tomadas, disjuntores e tudo para sua instalação elétrica.',
-    items: ['Interruptores', 'Tomadas', 'Disjuntores', 'Quadros'],
+    description: 'Interruptores, tomadas, disjuntores e quadros.',
   },
   {
     icon: Package,
     title: 'Utilidades',
-    description: 'Produtos diversos para reparos, manutenção e uso geral.',
-    items: ['Fitas', 'Adesivos', 'EPIs', 'Acessórios'],
+    description: 'Fitas, adesivos, EPIs e acessórios diversos.',
   },
 ];
 
@@ -69,31 +76,64 @@ const Products = () => {
           </p>
         </div>
 
-        {/* Products Grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        {/* Featured Products with Images */}
+        <div className="grid md:grid-cols-2 gap-6 mb-12">
           {products.map((product, index) => (
             <div
               key={index}
-              className="group bg-card rounded-2xl p-6 border border-border hover:border-accent/50 hover:shadow-elevated transition-all duration-300 hover-lift"
+              className="group bg-card rounded-2xl overflow-hidden border border-border hover:border-accent/50 hover:shadow-elevated transition-all duration-300"
             >
-              <div className="w-14 h-14 bg-gradient-gold rounded-xl flex items-center justify-center mb-5 group-hover:shadow-gold transition-shadow">
-                <product.icon className="w-7 h-7 text-primary" />
+              {/* Image */}
+              <div className="relative h-48 overflow-hidden">
+                <img
+                  src={product.image}
+                  alt={`Produtos de ${product.title.toLowerCase()} disponíveis na General Materiais Elétricos`}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent" />
+                <div className="absolute bottom-4 left-4">
+                  <div className="w-12 h-12 bg-gradient-gold rounded-xl flex items-center justify-center shadow-gold">
+                    <product.icon className="w-6 h-6 text-primary" />
+                  </div>
+                </div>
               </div>
-              <h3 className="text-xl font-bold text-foreground mb-3">{product.title}</h3>
-              <p className="text-muted-foreground text-sm mb-4 leading-relaxed">
+              
+              {/* Content */}
+              <div className="p-6">
+                <h3 className="text-xl font-bold text-foreground mb-3">{product.title}</h3>
+                <p className="text-muted-foreground text-sm mb-4 leading-relaxed">
+                  {product.description}
+                </p>
+                <ul className="grid grid-cols-2 gap-2">
+                  {product.items.map((item, itemIndex) => (
+                    <li
+                      key={itemIndex}
+                      className="text-sm text-muted-foreground flex items-center gap-2"
+                    >
+                      <span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Other Products */}
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
+          {otherProducts.map((product, index) => (
+            <div
+              key={index}
+              className="group bg-card rounded-xl p-5 border border-border hover:border-accent/50 hover:shadow-card transition-all duration-300 hover-lift"
+            >
+              <div className="w-11 h-11 bg-accent/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-accent/20 transition-colors">
+                <product.icon className="w-5 h-5 text-accent" />
+              </div>
+              <h3 className="text-lg font-bold text-foreground mb-2">{product.title}</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">
                 {product.description}
               </p>
-              <ul className="space-y-2">
-                {product.items.map((item, itemIndex) => (
-                  <li
-                    key={itemIndex}
-                    className="text-sm text-muted-foreground flex items-center gap-2"
-                  >
-                    <span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />
-                    {item}
-                  </li>
-                ))}
-              </ul>
             </div>
           ))}
         </div>

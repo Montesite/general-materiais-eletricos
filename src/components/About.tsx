@@ -1,4 +1,5 @@
 import { Target, Eye, Heart, Award, Users, Clock } from 'lucide-react';
+import aboutStoreImage from '@/assets/about-store.jpg';
 
 const values = [
   {
@@ -53,19 +54,28 @@ const About = () => {
         {/* History */}
         <div className="grid lg:grid-cols-2 gap-12 items-center mb-20">
           <div className="relative">
-            <div className="aspect-square rounded-2xl bg-gradient-hero overflow-hidden relative">
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="text-center p-8">
-                  <div className="w-24 h-24 mx-auto mb-6 bg-gradient-gold rounded-full flex items-center justify-center">
-                    <Award className="w-12 h-12 text-primary" />
+            <div className="aspect-square rounded-2xl overflow-hidden relative shadow-elevated">
+              <img 
+                src={aboutStoreImage} 
+                alt="Interior da loja General Materiais Elétricos com prateleiras organizadas de cabos e materiais elétricos" 
+                className="w-full h-full object-cover"
+              />
+              {/* Overlay with badge */}
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent" />
+              <div className="absolute bottom-6 left-6 right-6">
+                <div className="flex items-center gap-3">
+                  <div className="w-12 h-12 bg-gradient-gold rounded-full flex items-center justify-center">
+                    <Award className="w-6 h-6 text-primary" />
                   </div>
-                  <h3 className="text-2xl font-bold text-primary-foreground mb-2">Nossa história</h3>
-                  <p className="text-primary-foreground/70">Construindo confiança desde 2025</p>
+                  <div>
+                    <h3 className="text-lg font-bold text-primary-foreground">Nossa loja</h3>
+                    <p className="text-primary-foreground/70 text-sm">Variedade e organização</p>
+                  </div>
                 </div>
               </div>
               {/* Decorative elements */}
-              <div className="absolute top-4 left-4 w-16 h-16 border-l-2 border-t-2 border-accent/30" />
-              <div className="absolute bottom-4 right-4 w-16 h-16 border-r-2 border-b-2 border-accent/30" />
+              <div className="absolute top-4 left-4 w-16 h-16 border-l-2 border-t-2 border-accent/50" />
+              <div className="absolute bottom-4 right-4 w-16 h-16 border-r-2 border-b-2 border-accent/50" />
             </div>
           </div>
 
