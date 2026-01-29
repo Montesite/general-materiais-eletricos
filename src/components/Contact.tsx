@@ -10,7 +10,7 @@ const Contact = () => {
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: `url(${bgContact})` }}
       >
-        <div className="absolute inset-0 bg-background/95" />
+        <div className="absolute inset-0 bg-background/85" />
       </div>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
