@@ -37,7 +37,7 @@ const values = [
 
 const About = () => {
   return (
-    <section id="sobre" className="py-12 sm:py-16 md:py-20 lg:py-32 relative overflow-hidden">
+    <section id="sobre" className="py-12 sm:py-16 md:py-20 lg:py-28 xl:py-32 2xl:py-40 relative overflow-hidden">
       {/* Background Image */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
@@ -45,24 +45,24 @@ const About = () => {
       >
         <div className="absolute inset-0 bg-background/85" />
       </div>
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="container mx-auto relative z-10">
         {/* Section Header */}
-        <div className="max-w-3xl mx-auto text-center mb-10 sm:mb-12 lg:mb-16">
+        <div className="max-w-4xl mx-auto text-center mb-10 sm:mb-12 lg:mb-16 xl:mb-20">
           <span className="text-accent font-semibold text-xs sm:text-sm uppercase tracking-wider mb-3 sm:mb-4 block">
             Quem somos
           </span>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4 sm:mb-6">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-foreground mb-4 sm:mb-6">
             Conheça a <span className="text-gradient-gold">General</span>
           </h2>
-          <p className="text-muted-foreground text-base sm:text-lg px-2">
+          <p className="text-muted-foreground text-base sm:text-lg lg:text-xl px-2">
             Fornecemos soluções completas em materiais elétricos e de construção, sempre com foco em qualidade, segurança e sustentabilidade.
           </p>
         </div>
 
         {/* History */}
-        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center mb-12 sm:mb-16 lg:mb-20">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 xl:gap-16 2xl:gap-20 items-center mb-12 sm:mb-16 lg:mb-20 xl:mb-28">
           <div className="relative order-2 lg:order-1">
-            <div className="aspect-[4/3] lg:aspect-square rounded-xl sm:rounded-2xl overflow-hidden relative shadow-elevated">
+            <div className="aspect-[4/3] lg:aspect-square xl:aspect-[4/3] rounded-xl sm:rounded-2xl lg:rounded-3xl overflow-hidden relative shadow-elevated">
               <img 
                 src={aboutStoreImage} 
                 alt="Interior da loja General Materiais Elétricos com prateleiras organizadas de cabos e materiais elétricos" 
@@ -88,7 +88,7 @@ const About = () => {
           </div>
 
           <div className="order-1 lg:order-2">
-            <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-foreground mb-4 sm:mb-6">
+            <h3 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-foreground mb-4 sm:mb-6 lg:mb-8">
               Uma trajetória de <span className="text-accent">crescimento</span>
             </h3>
             <div className="space-y-3 sm:space-y-4 text-muted-foreground text-sm sm:text-base">
@@ -106,8 +106,8 @@ const About = () => {
         </div>
 
         {/* Mission, Vision */}
-        <div className="grid md:grid-cols-2 gap-4 sm:gap-6 lg:gap-8 mb-12 sm:mb-16 lg:mb-20">
-          <div className="bg-primary rounded-xl sm:rounded-2xl p-6 sm:p-8 lg:p-10">
+        <div className="grid md:grid-cols-2 gap-4 sm:gap-6 lg:gap-8 xl:gap-10 mb-12 sm:mb-16 lg:mb-20 xl:mb-28">
+          <div className="bg-primary rounded-xl sm:rounded-2xl lg:rounded-3xl p-6 sm:p-8 lg:p-10 xl:p-12">
             <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-gold rounded-lg sm:rounded-xl flex items-center justify-center mb-4 sm:mb-6">
               <Target className="w-6 h-6 sm:w-7 sm:h-7 text-primary" />
             </div>
@@ -117,7 +117,7 @@ const About = () => {
             </p>
           </div>
 
-          <div className="bg-secondary rounded-xl sm:rounded-2xl p-6 sm:p-8 lg:p-10 border border-border">
+          <div className="bg-secondary rounded-xl sm:rounded-2xl lg:rounded-3xl p-6 sm:p-8 lg:p-10 xl:p-12 border border-border">
             <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-gold rounded-lg sm:rounded-xl flex items-center justify-center mb-4 sm:mb-6">
               <Eye className="w-6 h-6 sm:w-7 sm:h-7 text-primary" />
             </div>
@@ -130,10 +130,10 @@ const About = () => {
 
         {/* Values */}
         <div>
-          <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-foreground text-center mb-8 sm:mb-10 lg:mb-12">
+          <h3 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-foreground text-center mb-8 sm:mb-10 lg:mb-12 xl:mb-16">
             Nossos <span className="text-gradient-gold">valores</span>
           </h3>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 lg:gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 lg:gap-6 xl:gap-8">
             {values.map((value, index) => (
               <div
                 key={index}
