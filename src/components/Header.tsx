@@ -1,12 +1,14 @@
 import { useState, useEffect } from 'react';
-import { Menu, X, Zap } from 'lucide-react';
+import { Menu, X, Zap, Store } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Link, useLocation } from 'react-router-dom';
 
 const navLinks = [
-  { href: '#inicio', label: 'Início' },
-  { href: '#sobre', label: 'Sobre' },
-  { href: '#produtos', label: 'Produtos' },
-  { href: '#contato', label: 'Contato' },
+  { href: '#inicio', label: 'Início', isAnchor: true },
+  { href: '#sobre', label: 'Sobre', isAnchor: true },
+  { href: '#produtos', label: 'Produtos', isAnchor: true },
+  { href: '/vitrine', label: 'Vitrine', isAnchor: false },
+  { href: '#contato', label: 'Contato', isAnchor: true },
 ];
 
 const Header = () => {
@@ -69,17 +71,28 @@ const Header = () => {
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center gap-8">
             {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                onClick={(e) => {
-                  e.preventDefault();
-                  handleNavClick(link.href);
-                }}
-                className="text-primary-foreground/80 hover:text-accent font-medium transition-colors duration-300 text-sm uppercase tracking-wide"
-              >
-                {link.label}
-              </a>
+              link.isAnchor ? (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick(link.href);
+                  }}
+                  className="text-primary-foreground/80 hover:text-accent font-medium transition-colors duration-300 text-sm uppercase tracking-wide"
+                >
+                  {link.label}
+                </a>
+              ) : (
+                <Link
+                  key={link.href}
+                  to={link.href}
+                  className="text-primary-foreground/80 hover:text-accent font-medium transition-colors duration-300 text-sm uppercase tracking-wide flex items-center gap-1"
+                >
+                  <Store className="w-4 h-4" />
+                  {link.label}
+                </Link>
+              )
             ))}
           </nav>
 
@@ -110,17 +123,29 @@ const Header = () => {
           <nav className="md:hidden py-4 border-t border-primary-foreground/10">
             <div className="flex flex-col gap-4">
               {navLinks.map((link) => (
-                <a
-                  key={link.href}
-                  href={link.href}
-                  onClick={(e) => {
-                    e.preventDefault();
-                    handleNavClick(link.href);
-                  }}
-                  className="text-primary-foreground/80 hover:text-accent font-medium transition-colors duration-300 text-sm uppercase tracking-wide py-2"
-                >
-                  {link.label}
-                </a>
+                link.isAnchor ? (
+                  <a
+                    key={link.href}
+                    href={link.href}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      handleNavClick(link.href);
+                    }}
+                    className="text-primary-foreground/80 hover:text-accent font-medium transition-colors duration-300 text-sm uppercase tracking-wide py-2"
+                  >
+                    {link.label}
+                  </a>
+                ) : (
+                  <Link
+                    key={link.href}
+                    to={link.href}
+                    onClick={() => setIsMobileMenuOpen(false)}
+                    className="text-primary-foreground/80 hover:text-accent font-medium transition-colors duration-300 text-sm uppercase tracking-wide py-2 flex items-center gap-2"
+                  >
+                    <Store className="w-4 h-4" />
+                    {link.label}
+                  </Link>
+                )
               ))}
               <Button
                 asChild

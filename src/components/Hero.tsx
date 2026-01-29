@@ -1,5 +1,6 @@
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Store } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Link } from 'react-router-dom';
 import heroBackground from '@/assets/hero-background.jpg';
 
 const Hero = () => {
@@ -76,9 +77,10 @@ const Hero = () => {
               size="lg"
               className="bg-primary-foreground/20 border border-primary-foreground/40 text-primary-foreground hover:bg-accent hover:text-accent-foreground hover:border-accent font-semibold text-lg px-8 py-6 backdrop-blur-sm"
             >
-              <a href="#produtos">
-                Ver produtos
-              </a>
+              <Link to="/vitrine">
+                <Store className="mr-2 w-5 h-5" />
+                Ver vitrine
+              </Link>
             </Button>
           </div>
 
