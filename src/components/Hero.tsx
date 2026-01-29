@@ -1,12 +1,22 @@
 import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import heroBackground from '@/assets/hero-background.jpg';
 
 const Hero = () => {
   return (
     <section
       id="inicio"
-      className="relative min-h-screen flex items-center justify-center bg-gradient-hero pt-20 overflow-hidden"
+      className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden"
     >
+      {/* Background Image */}
+      <div 
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${heroBackground})` }}
+      >
+        {/* Dark Overlay */}
+        <div className="absolute inset-0 bg-primary/85" />
+      </div>
+
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div
@@ -26,7 +36,7 @@ const Hero = () => {
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-accent/30 bg-accent/10 mb-8 animate-fade-in">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-accent/30 bg-accent/10 backdrop-blur-sm mb-8 animate-fade-in">
             <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
             <span className="text-accent text-sm font-medium">
               Qualidade e confiança desde 2025
@@ -34,18 +44,18 @@ const Hero = () => {
           </div>
 
           {/* H1 - Company Name */}
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-primary-foreground mb-6 animate-slide-up">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-primary-foreground mb-6 animate-slide-up drop-shadow-lg">
             General{' '}
             <span className="text-gradient-gold">Materiais Elétricos</span>
           </h1>
 
           {/* H2 - Description */}
-          <h2 className="text-lg sm:text-xl md:text-2xl text-primary-foreground/70 mb-8 max-w-2xl mx-auto animate-slide-up font-light" style={{ animationDelay: '0.1s' }}>
+          <h2 className="text-lg sm:text-xl md:text-2xl text-primary-foreground/80 mb-8 max-w-2xl mx-auto animate-slide-up font-light drop-shadow-md" style={{ animationDelay: '0.1s' }}>
             Sua parceira completa em materiais elétricos e de construção com qualidade, variedade e os melhores preços da região
           </h2>
 
           {/* Slogan */}
-          <p className="text-accent font-semibold text-lg mb-10 animate-fade-in italic" style={{ animationDelay: '0.2s' }}>
+          <p className="text-accent font-semibold text-lg mb-10 animate-fade-in italic drop-shadow-md" style={{ animationDelay: '0.2s' }}>
             "Materiais de qualidade, energia para crescer"
           </p>
 
@@ -65,7 +75,7 @@ const Hero = () => {
               asChild
               size="lg"
               variant="outline"
-              className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 hover:border-accent hover:text-accent font-semibold text-lg px-8 py-6"
+              className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 hover:border-accent hover:text-accent font-semibold text-lg px-8 py-6 backdrop-blur-sm"
             >
               <a href="#produtos">
                 Ver produtos
@@ -82,10 +92,10 @@ const Hero = () => {
               { value: '5★', label: 'Avaliação' },
             ].map((stat, index) => (
               <div key={index} className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-accent mb-2">
+                <div className="text-3xl md:text-4xl font-bold text-accent mb-2 drop-shadow-md">
                   {stat.value}
                 </div>
-                <div className="text-primary-foreground/60 text-sm uppercase tracking-wide">
+                <div className="text-primary-foreground/70 text-sm uppercase tracking-wide">
                   {stat.label}
                 </div>
               </div>
