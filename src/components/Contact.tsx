@@ -77,15 +77,6 @@ const Contact = () => {
               <h3 className="font-semibold text-primary-foreground mb-4">Siga-nos nas redes sociais</h3>
               <div className="flex gap-4">
                 <a
-                  href="https://www.instagram.com/silvacassianog"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-12 h-12 bg-primary-foreground/10 rounded-xl flex items-center justify-center hover:bg-accent hover:text-accent-foreground transition-colors group"
-                  aria-label="Instagram pessoal"
-                >
-                  <Instagram className="w-5 h-5 text-primary-foreground group-hover:text-accent-foreground" />
-                </a>
-                <a
                   href="https://www.instagram.com/generaleletricaeconstrucoes"
                   target="_blank"
                   rel="noopener noreferrer"
