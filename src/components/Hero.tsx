@@ -74,8 +74,7 @@ const Hero = () => {
             <Button
               asChild
               size="lg"
-              variant="outline"
-              className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 hover:border-accent hover:text-accent font-semibold text-lg px-8 py-6 backdrop-blur-sm"
+              className="bg-primary-foreground/20 border border-primary-foreground/40 text-primary-foreground hover:bg-accent hover:text-accent-foreground hover:border-accent font-semibold text-lg px-8 py-6 backdrop-blur-sm"
             >
               <a href="#produtos">
                 Ver produtos
