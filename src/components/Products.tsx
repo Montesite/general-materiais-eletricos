@@ -1,5 +1,6 @@
-import { Wrench, Cable, Layers, Droplets, Building2, Lightbulb, Plug, Package } from 'lucide-react';
+import { Wrench, Cable, Layers, Droplets, Building2, Lightbulb, Plug, Package, Store, ArrowRight, ShoppingBag, Tag } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Link } from 'react-router-dom';
 import productToolsImage from '@/assets/product-tools.jpg';
 import productCablesImage from '@/assets/product-cables.jpg';
 import productLightingImage from '@/assets/product-lighting.jpg';
@@ -138,7 +139,70 @@ const Products = () => {
           ))}
         </div>
 
-        {/* CTA */}
+        {/* Vitrine CTA Section */}
+        <div className="mb-16">
+          <div className="relative rounded-3xl overflow-hidden bg-gradient-hero">
+            {/* Decorative Elements */}
+            <div className="absolute top-0 right-0 w-64 h-64 bg-accent/10 rounded-full -translate-y-1/2 translate-x-1/2" />
+            <div className="absolute bottom-0 left-0 w-48 h-48 bg-accent/5 rounded-full translate-y-1/2 -translate-x-1/2" />
+            <div className="absolute top-4 left-4 w-16 h-16 border-l-2 border-t-2 border-accent/30" />
+            <div className="absolute bottom-4 right-4 w-16 h-16 border-r-2 border-b-2 border-accent/30" />
+            
+            <div className="relative z-10 p-8 md:p-12 lg:p-16">
+              <div className="grid lg:grid-cols-2 gap-8 items-center">
+                <div>
+                  <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-accent/30 bg-accent/10 mb-6">
+                    <Store className="w-4 h-4 text-accent" />
+                    <span className="text-accent text-sm font-medium">Vitrine online</span>
+                  </div>
+                  
+                  <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-primary-foreground mb-4">
+                    Explore nossa <span className="text-gradient-gold">vitrine completa</span>
+                  </h3>
+                  
+                  <p className="text-primary-foreground/70 text-lg mb-8 max-w-xl">
+                    Navegue por todo o nosso catálogo de produtos com preços atualizados, fotos e descrições detalhadas. Encontre tudo o que você precisa em um só lugar!
+                  </p>
+                  
+                  <div className="flex flex-col sm:flex-row gap-4">
+                    <Button
+                      asChild
+                      size="lg"
+                      className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold text-lg px-8 py-6 shadow-gold"
+                    >
+                      <Link to="/vitrine">
+                        Acessar vitrine
+                        <ArrowRight className="ml-2 w-5 h-5" />
+                      </Link>
+                    </Button>
+                  </div>
+                </div>
+                
+                <div className="grid grid-cols-2 gap-4">
+                  <div className="bg-primary-foreground/10 backdrop-blur-sm rounded-2xl p-6 text-center hover-lift">
+                    <ShoppingBag className="w-10 h-10 text-accent mx-auto mb-3" />
+                    <h4 className="text-primary-foreground font-semibold mb-1">Catálogo completo</h4>
+                    <p className="text-primary-foreground/60 text-sm">Todos os produtos disponíveis</p>
+                  </div>
+                  <div className="bg-primary-foreground/10 backdrop-blur-sm rounded-2xl p-6 text-center hover-lift">
+                    <Tag className="w-10 h-10 text-accent mx-auto mb-3" />
+                    <h4 className="text-primary-foreground font-semibold mb-1">Preços atualizados</h4>
+                    <p className="text-primary-foreground/60 text-sm">Sempre o melhor valor</p>
+                  </div>
+                  <div className="bg-primary-foreground/10 backdrop-blur-sm rounded-2xl p-6 text-center hover-lift col-span-2">
+                    <div className="flex items-center justify-center gap-2 text-accent mb-2">
+                      <span className="text-3xl font-bold">500+</span>
+                      <span className="text-lg">produtos</span>
+                    </div>
+                    <p className="text-primary-foreground/60 text-sm">Disponíveis na nossa vitrine online</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* WhatsApp CTA */}
         <div className="text-center">
           <div className="inline-flex flex-col sm:flex-row gap-4 items-center justify-center p-8 rounded-2xl bg-primary">
             <div className="text-center sm:text-left">
