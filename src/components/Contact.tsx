@@ -110,27 +110,15 @@ const Contact = () => {
                 Nossa equipe está pronta para te atender e ajudar a encontrar os melhores materiais para sua obra ou projeto elétrico.
               </p>
 
-              <div className="space-y-3 sm:space-y-4">
-                <Button
-                  asChild
-                  size="lg"
-                  className="w-full bg-accent hover:bg-accent/90 text-accent-foreground font-semibold text-base sm:text-lg py-5 sm:py-6 shadow-gold"
-                >
-                  <a href="https://wa.me/5527999999999" target="_blank" rel="noopener noreferrer">
-                    Falar pelo WhatsApp
-                  </a>
-                </Button>
-                <Button
-                  asChild
-                  size="lg"
-                  variant="outline"
-                  className="w-full border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 hover:border-accent font-semibold text-base sm:text-lg py-5 sm:py-6"
-                >
-                  <a href="mailto:generaleletricaeconstrucao@gmail.com">
-                    Enviar e-mail
-                  </a>
-                </Button>
-              </div>
+              <Button
+                asChild
+                size="lg"
+                className="w-full bg-accent hover:bg-accent/90 text-accent-foreground font-semibold text-base sm:text-lg py-5 sm:py-6 shadow-gold"
+              >
+                <a href="https://wa.me/5527999999999" target="_blank" rel="noopener noreferrer">
+                  Falar pelo WhatsApp
+                </a>
+              </Button>
 
               <p className="text-primary-foreground/50 text-xs sm:text-sm mt-4 sm:mt-6 text-center">
                 Respondemos em até 24 horas úteis
