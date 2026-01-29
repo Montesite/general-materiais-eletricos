@@ -6,8 +6,8 @@ const Vitrine = () => {
 
   useEffect(() => {
     const calculateHeight = () => {
-      // Header: 80px, Badge: 63px
-      const height = window.innerHeight - 80 - 63;
+      // Header: 80px only (no badge)
+      const height = window.innerHeight - 80;
       setIframeHeight(height);
     };
 
@@ -17,9 +17,19 @@ const Vitrine = () => {
     // Prevent body scroll
     document.body.style.overflow = 'hidden';
 
+    // Hide MonteSite badge on this page
+    const badge = document.getElementById('montesite-footer-badge');
+    if (badge) {
+      badge.style.display = 'none';
+    }
+
     return () => {
       window.removeEventListener('resize', calculateHeight);
       document.body.style.overflow = '';
+      // Restore badge when leaving the page
+      if (badge) {
+        badge.style.display = '';
+      }
     };
   }, []);
 
@@ -42,13 +52,6 @@ const Vitrine = () => {
           title="Vitrine de Produtos - General Materiais Elétricos"
         />
       </main>
-
-      {/* Badge MonteSite - 63px */}
-      <div 
-        id="montesite-footer-badge-vitrine"
-        className="w-full"
-        style={{ height: '63px' }}
-      />
     </div>
   );
 };
