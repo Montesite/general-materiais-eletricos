@@ -1,10 +1,18 @@
 import { Mail, Phone, MapPin, Clock, Instagram } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import bgContact from '@/assets/bg-contact.jpg';
 
 const Contact = () => {
   return (
-    <section id="contato" className="py-12 sm:py-16 md:py-20 lg:py-32 bg-background">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="contato" className="py-12 sm:py-16 md:py-20 lg:py-32 relative overflow-hidden">
+      {/* Background Image */}
+      <div 
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${bgContact})` }}
+      >
+        <div className="absolute inset-0 bg-background/95" />
+      </div>
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center mb-10 sm:mb-12 lg:mb-16">
           <span className="text-accent font-semibold text-xs sm:text-sm uppercase tracking-wider mb-3 sm:mb-4 block">
