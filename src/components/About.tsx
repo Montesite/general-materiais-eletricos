@@ -1,5 +1,6 @@
 import { Target, Eye, Heart, Award, Users, Clock } from 'lucide-react';
 import aboutStoreImage from '@/assets/about-store.jpg';
+import bgAbout from '@/assets/bg-about.jpg';
 
 const values = [
   {
@@ -36,8 +37,15 @@ const values = [
 
 const About = () => {
   return (
-    <section id="sobre" className="py-12 sm:py-16 md:py-20 lg:py-32 bg-background">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="sobre" className="py-12 sm:py-16 md:py-20 lg:py-32 relative overflow-hidden">
+      {/* Background Image */}
+      <div 
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${bgAbout})` }}
+      >
+        <div className="absolute inset-0 bg-background/95" />
+      </div>
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center mb-10 sm:mb-12 lg:mb-16">
           <span className="text-accent font-semibold text-xs sm:text-sm uppercase tracking-wider mb-3 sm:mb-4 block">

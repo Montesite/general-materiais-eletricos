@@ -5,7 +5,7 @@ import productToolsImage from '@/assets/product-tools.jpg';
 import productCablesImage from '@/assets/product-cables.jpg';
 import productLightingImage from '@/assets/product-lighting.jpg';
 import productConstructionImage from '@/assets/product-construction.jpg';
-
+import bgProducts from '@/assets/bg-products.jpg';
 const products = [
   {
     icon: Wrench,
@@ -62,8 +62,15 @@ const otherProducts = [
 
 const Products = () => {
   return (
-    <section id="produtos" className="py-12 sm:py-16 md:py-20 lg:py-32 bg-secondary">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="produtos" className="py-12 sm:py-16 md:py-20 lg:py-32 relative overflow-hidden">
+      {/* Background Image */}
+      <div 
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${bgProducts})` }}
+      >
+        <div className="absolute inset-0 bg-secondary/95" />
+      </div>
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center mb-10 sm:mb-12 lg:mb-16">
           <span className="text-accent font-semibold text-xs sm:text-sm uppercase tracking-wider mb-3 sm:mb-4 block">
