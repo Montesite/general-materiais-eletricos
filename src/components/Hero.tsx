@@ -7,7 +7,7 @@ const Hero = () => {
   return (
     <section
       id="inicio"
-      className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden"
+      className="relative min-h-screen flex items-center justify-center pt-20 pb-8 overflow-hidden"
     >
       {/* Background Image */}
       <div 
@@ -28,64 +28,64 @@ const Hero = () => {
         />
       </div>
 
-      {/* Gold Accent Lines */}
-      <div className="absolute top-0 left-0 w-1 h-32 bg-gradient-gold" />
-      <div className="absolute bottom-0 right-0 w-1 h-32 bg-gradient-gold" />
-      <div className="absolute top-20 right-0 w-32 h-1 bg-gradient-gold" />
-      <div className="absolute bottom-20 left-0 w-32 h-1 bg-gradient-gold" />
+      {/* Gold Accent Lines - Hidden on mobile */}
+      <div className="hidden sm:block absolute top-0 left-0 w-1 h-24 md:h-32 bg-gradient-gold" />
+      <div className="hidden sm:block absolute bottom-0 right-0 w-1 h-24 md:h-32 bg-gradient-gold" />
+      <div className="hidden sm:block absolute top-20 right-0 w-24 md:w-32 h-1 bg-gradient-gold" />
+      <div className="hidden sm:block absolute bottom-20 left-0 w-24 md:w-32 h-1 bg-gradient-gold" />
 
-      <div className="container mx-auto px-4 relative z-10">
-        <div className="max-w-4xl mx-auto text-center">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="max-w-5xl mx-auto text-center">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-accent/30 bg-accent/10 backdrop-blur-sm mb-8 animate-fade-in">
+          <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full border border-accent/30 bg-accent/10 backdrop-blur-sm mb-6 sm:mb-8 animate-fade-in">
             <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
-            <span className="text-accent text-sm font-medium">
+            <span className="text-accent text-xs sm:text-sm font-medium">
               Qualidade e confiança desde 2025
             </span>
           </div>
 
           {/* H1 - Company Name */}
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-primary-foreground mb-6 animate-slide-up drop-shadow-lg">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-primary-foreground mb-4 sm:mb-6 animate-slide-up drop-shadow-lg leading-tight">
             General{' '}
-            <span className="text-gradient-gold">Materiais Elétricos</span>
+            <span className="text-gradient-gold block sm:inline">Materiais Elétricos</span>
           </h1>
 
           {/* H2 - Description */}
-          <h2 className="text-lg sm:text-xl md:text-2xl text-primary-foreground/80 mb-8 max-w-2xl mx-auto animate-slide-up font-light drop-shadow-md" style={{ animationDelay: '0.1s' }}>
+          <h2 className="text-base sm:text-lg md:text-xl lg:text-2xl text-primary-foreground/80 mb-6 sm:mb-8 max-w-2xl mx-auto animate-slide-up font-light drop-shadow-md px-2" style={{ animationDelay: '0.1s' }}>
             Sua parceira completa em materiais elétricos e de construção com qualidade, variedade e os melhores preços da região
           </h2>
 
           {/* Slogan */}
-          <p className="text-accent font-semibold text-lg mb-10 animate-fade-in italic drop-shadow-md" style={{ animationDelay: '0.2s' }}>
+          <p className="text-accent font-semibold text-base sm:text-lg mb-8 sm:mb-10 animate-fade-in italic drop-shadow-md" style={{ animationDelay: '0.2s' }}>
             "Materiais de qualidade, energia para crescer"
           </p>
 
           {/* CTAs */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up" style={{ animationDelay: '0.3s' }}>
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center animate-slide-up px-4 sm:px-0" style={{ animationDelay: '0.3s' }}>
             <Button
               asChild
               size="lg"
-              className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold text-lg px-8 py-6 shadow-gold"
+              className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold text-base sm:text-lg px-6 sm:px-8 py-5 sm:py-6 shadow-gold w-full sm:w-auto"
             >
               <a href="https://wa.me/5527999999999" target="_blank" rel="noopener noreferrer">
                 Solicitar orçamento
-                <ArrowRight className="ml-2 w-5 h-5" />
+                <ArrowRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5" />
               </a>
             </Button>
             <Button
               asChild
               size="lg"
-              className="bg-primary-foreground/20 border border-primary-foreground/40 text-primary-foreground hover:bg-accent hover:text-accent-foreground hover:border-accent font-semibold text-lg px-8 py-6 backdrop-blur-sm"
+              className="bg-primary-foreground/20 border border-primary-foreground/40 text-primary-foreground hover:bg-accent hover:text-accent-foreground hover:border-accent font-semibold text-base sm:text-lg px-6 sm:px-8 py-5 sm:py-6 backdrop-blur-sm w-full sm:w-auto"
             >
               <Link to="/vitrine">
-                <Store className="mr-2 w-5 h-5" />
+                <Store className="mr-2 w-4 h-4 sm:w-5 sm:h-5" />
                 Ver vitrine
               </Link>
             </Button>
           </div>
 
           {/* Stats */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-16 pt-16 border-t border-primary-foreground/10 animate-fade-in" style={{ animationDelay: '0.4s' }}>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 mt-12 sm:mt-16 pt-8 sm:pt-16 border-t border-primary-foreground/10 animate-fade-in" style={{ animationDelay: '0.4s' }}>
             {[
               { value: '10+', label: 'Categorias' },
               { value: '500+', label: 'Produtos' },
@@ -93,10 +93,10 @@ const Hero = () => {
               { value: '5★', label: 'Avaliação' },
             ].map((stat, index) => (
               <div key={index} className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-accent mb-2 drop-shadow-md">
+                <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-accent mb-1 sm:mb-2 drop-shadow-md">
                   {stat.value}
                 </div>
-                <div className="text-primary-foreground/70 text-sm uppercase tracking-wide">
+                <div className="text-primary-foreground/70 text-xs sm:text-sm uppercase tracking-wide">
                   {stat.label}
                 </div>
               </div>
@@ -106,7 +106,7 @@ const Hero = () => {
       </div>
 
       {/* Bottom Gradient */}
-      <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-24 sm:h-32 bg-gradient-to-t from-background to-transparent" />
     </section>
   );
 };
