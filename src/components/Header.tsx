@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react';
-import { Menu, X, Zap, Store, ArrowLeft } from 'lucide-react';
+import { Menu, X, Store, ArrowLeft } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Link, useLocation } from 'react-router-dom';
+import logo from '@/assets/logo.png';
 
 const navLinks = [
   { href: '#inicio', label: 'Início', isAnchor: true },
@@ -53,17 +54,11 @@ const Header = () => {
             to="/"
             className="flex items-center gap-2 group"
           >
-            <div className="w-10 h-10 bg-gradient-gold rounded-lg flex items-center justify-center group-hover:shadow-gold transition-shadow duration-300">
-              <Zap className="w-6 h-6 text-primary" />
-            </div>
-            <div className="hidden sm:block">
-              <span className="text-primary-foreground font-bold text-lg leading-tight block">
-                General
-              </span>
-              <span className="text-accent text-xs font-medium leading-tight block">
-                Materiais Elétricos
-              </span>
-            </div>
+            <img 
+              src={logo} 
+              alt="General Materiais Elétricos" 
+              className="h-12 sm:h-14 w-auto object-contain"
+            />
           </Link>
 
           {/* Navigation - Different for Vitrine page */}
