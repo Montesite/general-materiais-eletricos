@@ -12,3 +12,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://generalmateriaiseletricos.com.br/sitemap.xml
