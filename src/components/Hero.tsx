@@ -67,7 +67,7 @@ const Hero = () => {
               size="lg"
               className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold text-base sm:text-lg px-6 sm:px-8 py-5 sm:py-6 shadow-gold w-full sm:w-auto"
             >
-              <a href="https://wa.me/5527999999999" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/5527981353169" target="_blank" rel="noopener noreferrer">
                 Solicitar orçamento
                 <ArrowRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5" />
               </a>

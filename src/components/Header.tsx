@@ -67,7 +67,7 @@ const Header = () => {
                 </Link>
               </Button>
               <Button asChild className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold shadow-gold">
-                <a href="https://wa.me/5527999999999" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/5527981353169" target="_blank" rel="noopener noreferrer">
                   Fale conosco
                 </a>
               </Button>
@@ -90,7 +90,7 @@ const Header = () => {
               {/* CTA Button */}
               <div className="hidden md:block">
                 <Button asChild className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold shadow-gold">
-                  <a href="https://wa.me/5527999999999" target="_blank" rel="noopener noreferrer">
+                  <a href="https://wa.me/5527981353169" target="_blank" rel="noopener noreferrer">
                     Fale conosco
                   </a>
                 </Button>
@@ -116,7 +116,7 @@ const Header = () => {
                     {link.label}
                   </Link>)}
               <Button asChild className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold mt-2 w-full">
-                <a href="https://wa.me/5527999999999" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/5527981353169" target="_blank" rel="noopener noreferrer">
                   Fale conosco
                 </a>
               </Button>

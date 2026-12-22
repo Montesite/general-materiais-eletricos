@@ -225,7 +225,7 @@ const Products = () => {
               size="lg"
               className="bg-accent hover:bg-accent/90 text-accent-foreground font-semibold shadow-gold whitespace-nowrap w-full sm:w-auto"
             >
-              <a href="https://wa.me/5527999999999" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/5527981353169" target="_blank" rel="noopener noreferrer">
                 Falar no WhatsApp
               </a>
             </Button>

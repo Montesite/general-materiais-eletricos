@@ -123,7 +123,7 @@ const Contact = () => {
                 size="lg"
                 className="w-full bg-accent hover:bg-accent/90 text-accent-foreground font-semibold text-base sm:text-lg py-5 sm:py-6 shadow-gold"
               >
-                <a href="https://wa.me/5527999999999" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/5527981353169" target="_blank" rel="noopener noreferrer">
                   Falar pelo WhatsApp
                 </a>
               </Button>
